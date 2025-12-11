@@ -1,0 +1,88 @@
+/* BASIC PAGE RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f9f5ec;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #ff9933, #ffffff, #138808);
+    padding: 15px;
+    text-align: center;
+    border-bottom: 4px solid #222;
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* NAV BUTTONS */
+nav button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background: #222;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+nav button:hover {
+    background: #444;
+}
+
+/* PAGE SECTIONS */
+.page {
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* HOME HERO BOX */
+.hero-box {
+    background: rgba(255, 153, 51, 0.2);
+    padding: 20px;
+    margin-top: 20px;
+    border-left: 5px solid #138808;
+    border-radius: 8px;
+}
+
+/* CASE LIST BOXES */
+.caseBox {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border-left: 5px solid #ff9933;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 18px;
+    }
+
+    nav button {
+        padding: 8px 12px;
+        margin: 3px;
+    }
+}
+
+
+
+
+
+
+
